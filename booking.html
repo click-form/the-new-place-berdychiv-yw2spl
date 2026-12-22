@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head><meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39; https: data: blob:; script-src &#39;self&#39; &#39;unsafe-inline&#39; https:; style-src &#39;self&#39; &#39;unsafe-inline&#39; https:; img-src &#39;self&#39; https: data: blob:; connect-src &#39;self&#39; https:; frame-src https:; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;"><meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бронювання — The New Place</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="sx-header"><div class="sx-bar"><a class="sx-brand" href="index.html">The New Place</a><nav class="sx-nav" aria-label="Навігація"><a href="index.html" data-i18n="nav_home">Головна</a><a href="about.html" data-i18n="nav_about">Про нас</a><a href="services.html" data-i18n="nav_menu">Меню</a><a href="contacts.html" data-i18n="nav_contacts">Контакти</a><a class="sx-book active" href="booking.html" data-booking-i18n="0">Забронювати столик</a></nav><div class="sx-tools"><div class="lang-switch"><button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false">UA</button><div class="lang-options" hidden><button type="button" data-lang="uk">Українська</button><button type="button" data-lang="ru">Русский</button><button type="button" data-lang="en">English</button></div></div><button class="sx-burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="sx-mobile"><span></span><span></span><span></span></button></div></div><div class="sx-mobile" id="sx-mobile" hidden><nav aria-label="Мобільна навігація"><a href="index.html" data-i18n="nav_home">Головна</a><a href="about.html" data-i18n="nav_about">Про нас</a><a href="services.html" data-i18n="nav_menu">Меню</a><a href="contacts.html" data-i18n="nav_contacts">Контакти</a><a class="sx-book active" href="booking.html" data-booking-i18n="0">Забронювати столик</a></nav></div></header>
+
+    <main class="reserve-page"><section class="reserve-intro"><span class="reserve-kicker">The New Place</span><h1 data-booking-i18n="1">Забронювати столик</h1><p data-booking-i18n="2">Вкажіть ім’я, дату, годину та номер телефону.</p></section><section class="reserve-panel"><form id="demo-reservation"><div class="reserve-grid"><label><span data-booking-i18n="6">Ім’я</span><input required type="text" autocomplete="name" name="name"></label><label><span data-booking-i18n="3">Дата</span><input required type="date" name="date"></label><label><span data-booking-i18n="4">Година</span><input required type="time" step="3600" name="time"></label><label><span data-booking-i18n="7">Номер телефону</span><input required type="tel" autocomplete="tel" name="phone"></label></div><button type="submit" class="reserve-submit"><span data-booking-i18n="9">Забронювати</span></button><p id="reserve-status" role="status" hidden></p></form></section></main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <span class="logo">The New Place</span>
+                <p data-i18n="footer_desc">Кафе у Бердичеві</p>
+            </div>
+            <div class="footer-info">
+                <p>вулиця Європейська, 5/7, Бердичів, Житомирська область, Україна, 13300</p>
+                <p><a href="tel:+380980724303">+380 98 072 4303</a></p>
+                <p><a href="https://www.google.com/maps/search/?api=1&query=The%20New%20Place&query_place_id=ChIJAQCQinv5LEcRH40jcu2enW0" target="_blank" rel="noopener" data-i18n="footer_map">Google Maps</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+  <script src="assets/ui.js"></script>
+<script src="assets/booking.js" defer></script></body>
+</html>
